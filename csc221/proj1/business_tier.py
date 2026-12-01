@@ -1,10 +1,13 @@
 class Employee:
+    """
+    Defines an employee, with a specified identifier, name, number and email
+    """
 
-    def __init__(self, id:int, firstName:int, lastName:int, phoneNumber:str, email:str):
+    def __init__(self, id:int, first_name:str, last_name:str, phone_number:str, email:str):
         self.__id = id
-        self.__firstName = firstName
-        self.__lastName = lastName
-        self.__phoneNumber = phoneNumber
+        self.__firstName = first_name
+        self.__lastName = last_name
+        self.__phoneNumber = phone_number
         self.__email = email
 
     def getId(self):
@@ -40,8 +43,11 @@ class Employee:
     pass
 
 class Task:
+    """
+    Defines a task for an employee, with a specified identifier, name, and description
+    """
 
-    def __init(self, id:int, customerName:str, jobDescription:str, priceCharged:float, estHours:int):
+    def __init__(self, id:int, customerName:str, jobDescription:str, priceCharged:float, estHours:float):
         self.__id = id
         self.__customerName = customerName
         self.__jobDescription = jobDescription
@@ -79,8 +85,11 @@ class Task:
         self.__estHours = estHours
 
 class Assignment:
+    """
+    Defines an assignment for an employee, with a specified identifier, employee id, task id and completed or not
+    """
 
-    def __init__(self, id:int, employeeId:int, taskId:int, completed:bool):
+    def __init__(self, id:int, employeeId:int, taskId:int, completed:str):
         self.__id = id
         self.__employeeId = employeeId
         self.__taskId = taskId
