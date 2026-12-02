@@ -10,6 +10,9 @@ class Employee:
         self.__phoneNumber = phone_number
         self.__email = email
 
+    def __str__(self) -> str:
+        return f"Employee {self.__id}:\nName: {self.__firstName} {self.__lastName}\n{self.__phoneNumber}\n{self.__email}"
+
     def getId(self):
         return self.__id
 
@@ -40,8 +43,6 @@ class Employee:
     def setEmail(self, email):
         self.__email = email
 
-    pass
-
 class Task:
     """
     Defines a task for an employee, with a specified identifier, name, and description
@@ -53,6 +54,9 @@ class Task:
         self.__jobDescription = jobDescription
         self.__priceCharged = priceCharged
         self.__estHours = estHours
+
+    def __str__(self) -> str:
+        return f"Task {self.__id}:\nAssigned to Customer: {self.__customerName}\n{self.__jobDescription}\nCharge: {self.__priceCharged}\nEstimated Hours to Complete: {self.__estHours}"
 
     def getId(self):
         return self.__id
@@ -94,6 +98,9 @@ class Assignment:
         self.__employeeId = employeeId
         self.__taskId = taskId
         self.__completed = completed
+
+    def __str__(self) -> str:
+        return f"Assignment {self.__id}:\nAssigned to Employee #: {self.__employeeId}\nTask ID: {self.__taskId}\nCompleted? {self.__completed}"
 
     def getId(self):
         return self.__id
